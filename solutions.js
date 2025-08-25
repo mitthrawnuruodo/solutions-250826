@@ -1,4 +1,4 @@
-// Level 1: Basics
+// 1: Basics
 
 // 1. String Length: Write a string "Strawberry" and use .length to find out how many characters it has.
 const fruit1 = "Strawberry";
@@ -13,7 +13,7 @@ const dessert = "Ice Cream";
 console.log("3:", dessert.toUpperCase(), dessert.toLowerCase()); // "ICE CREAM" "ice cream"
 
 
-// Level 2: Formatting & Manipulation
+// 2: Formatting & Manipulation
 
 // 4. Trimming Whitespace: Make a string with spaces around it: "   Donut   ". Use .trim() to remove the spaces.
 const snack = "   Donut   ";
@@ -39,7 +39,7 @@ const laugh = "ha ha ha";
 console.log("9:", laugh.replaceAll("ha", "ho")); // "ho ho ho"
 
 
-// Level 3: Searching & Comparison
+// 3: Searching & Comparison
 
 // 10. Check for Substring: Use "Pineapple pie". Test if it includes "apple".
 const pie = "Pineapple pie";
